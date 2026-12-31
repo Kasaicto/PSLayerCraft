@@ -1,0 +1,19 @@
+# PSLayerCraft
+
+## What It Does
+
+- Generates a finished PNG image and a layered, editable PSD from design requirements and delivery specifications.
+- Supports any canvas size and aspect ratio, for posters, long-form graphics, banners, key visuals, and other graphic design work.
+- Generates layered, text-free visual assets and typesets all text with real fonts so every text layer remains editable.
+- Organizes the PSD into the specified layer-group structure, with an adjustable safe-margin reference group.
+- Automatically verifies dimensions, color mode, layer groups, exact text content, and safe margins after export.
+- Treats delivery as accepted by default; on specific revision feedback, edits only the targeted layers of the previous version and saves a new version.
+- Supports an optional print-delivery branch (CMYK, 300dpi, bleed, crop marks, PDF output).
+
+## How to Use
+
+1. Install: place the entire `PSLayerCraft` directory into the WorkBuddy user skills folder `~/.workbuddy/skills/` (on Windows: `C:\Users\<username>\.workbuddy\skills\`), then restart WorkBuddy.
+2. Provide requirements: state the design request and delivery specifications (size, color palette, verbatim copy, subject and style, layer groups, output filenames). No step-by-step confirmation is needed.
+3. Receive delivery: the AI generates the PNG and layered PSD and delivers them directly. If approved, no reply is required and the task ends automatically.
+4. Request revisions: give specific feedback; the AI applies targeted edits to the previous version and saves `_v2`, `_v3`, etc., without overwriting earlier versions.
+5. Environment: Windows + Adobe Photoshop 28.0.1 + Python 3.10+ (dependencies: `pywin32`, `psd-tools`, `Pillow`, `numpy`); no telemetry that reads local machine data is enabled.
